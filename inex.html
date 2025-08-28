@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascata, Especificidade e Combinadores</title>
+    <a href=""></a>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cascata, Especificidade e Combinadores</h1>
+
+    <header>
+
+        <main>
+            <section>
+                <div>
+                    <h2>Regras da Cascata</h2>
+                    <p>A regra da cascata no CSS funciona determinando um processo de prioridade para aplicar estilos em um elemento quando há conflitos entre várias regras.</p>
+                    <ul>
+                        <li>Origem</li>
+                        <li>Peso</li>
+                        <li>Ordem de Aparição (Ordem do Código)</li>
+                        <li> Camadas em Cascata (@layer)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Especificidade</h2>
+                    <ul>
+                        <li>Tag > seleciona todos os elementos do tipo especificado (ex: p para parágrafos, div para divs)</li>
+                        <li>Classe > Regra 1 (p): 0, 0, 0, 1 (1 elemento) </li>
+                        <li>ID > é usado para aplicar um estilo a um elemento único, como `#meuID { color: red; }`</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Pseudo-classes</h2>
+                    <ul>
+                        <li>Algoritmo CalcularMedia: Define o nome do algoritmo. </li>
+                        <li>Inicio: Marca o início do algoritmo. </li>
+                        <li>Leia nota1: Lê o valor digitado pelo usuário e armazena na variável nota1. </li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Combinação de seletores</h2>
+                    <ul>
+                        <li>Seletor de descendente (espaço): Seleciona elementos que são filhos de um elemento especificado.</li>
+                        <li>Seletor de filho direto (>): Seleciona apenas os elementos que são filhos imediatos do elemento especificado. </li>
+                        <li>É possível combinar seletores de tipo, classe, ID e combinadores para atingir a máxima especificidade. Combinar classe e tipo.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Margin, Padding e Border</h2>
+                    <ul>
+                        <li>Margin:para definir o espaço em branco externo ao redor de um elemento HTML, criando um afastamento entre ele e outros elementos vizinhos ou as bordas da página</li>
+                        <li>Padding: para criar espaçamento interno dentro de um elemento, definindo a distância entre o conteúdo do elemento e a sua borda</li>
+                        <li>Border: para desenhar um contorno em torno de elementos HTML, definindo sua espessura, estilo e cor</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                    <h2>BOX MODEL</h2>
+                        <li>Representa cada elemento HTML como uma caixa retangular, controlando a forma como o espaço é distribuído dentro e ao redor do elemento.</li>
+                        <li>Ele é composto pelo conteúdo, preenchimento (padding), borda (border) e margem (margin). </li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </header>
+</body>
+</html>
